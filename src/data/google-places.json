@@ -196,5 +196,17 @@
     "matchedName": "Lucky Bay Brewing",
     "matchedAddress": "63 Bandy Creek Rd, Esperance WA 6450, Australia",
     "matchedAt": "2026-10-31T02:40:19.281Z"
+  },
+  "boston brewing::denmark::australia": {
+    "googlePlaceId": "ChIJYbmhZztvOSoRbk3GcFQ_n4Y",
+    "matchedName": "Boston Brewing Co.",
+    "matchedAddress": "678 South Coast Hwy, Hay WA 6333, Australia",
+    "matchedAt": "2026-11-10T08:04:35.739Z"
+  },
+  "hotel rottnest::rottnest island::australia": {
+    "googlePlaceId": "ChIJ02ZLcWtaLSoR64OflDTHgMM",
+    "matchedName": "Hotel Rottnest",
+    "matchedAddress": "Thompson Bay, 1 Bedford Ave, Rottnest Island WA 6161, Australia",
+    "matchedAt": "2026-11-10T08:04:36.110Z"
   }
 }
