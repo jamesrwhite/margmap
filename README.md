@@ -38,6 +38,7 @@ A web application for visualizing and rating pizza places on an interactive map,
 | [Lucky Bay Brewing](https://www.google.com/maps/search/?api=1&query=Lucky%20Bay%20Brewing%20Esperance%20Australia) | 7 | 6.5 | Esperance | Australia | 30/10/2026 | £11.56 | 6 | 7 | 9 | 7 | 0 | 10 | 8 | 8 | 8 |
 | [Boston Brewing](https://www.google.com/maps/search/?api=1&query=Boston%20Brewing%20Denmark%20Australia) | 7.1 | 6.2 | Denmark | Australia | 01/11/2026 | £13.13 | 7 | 7 | 7 | 7 | 5 | 10 | 8 | 8 | 8 |
 | [Hotel Rottnest](https://www.google.com/maps/search/?api=1&query=Hotel%20Rottnest%20Rottnest%20Island%20Australia) | 6.1 | 5.1 | Rottnest Island | Australia | 06/11/2026 | £14.39 | 7 | 7 | 7 | 6 | 0 | 5 | 6 | 7 | 7 |
+| [Amalfi](https://www.google.com/maps/search/?api=1&query=Amalfi%20Nailsworth%20England) | 6.6 | 5.1 | Nailsworth | England | 15/12/2026 | £16.50 | 6 | 6 | 8 | 7 | 5 | 5 | 6 | 8 | 6 |
 
 ## Project Structure
 

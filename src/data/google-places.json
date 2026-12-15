@@ -208,5 +208,11 @@
     "matchedName": "Hotel Rottnest",
     "matchedAddress": "Thompson Bay, 1 Bedford Ave, Rottnest Island WA 6161, Australia",
     "matchedAt": "2026-11-10T08:04:36.110Z"
+  },
+  "amalfi::nailsworth::england": {
+    "googlePlaceId": "ChIJ4ff_KYMMcUgR6eb1Ngc3yXc",
+    "matchedName": "Amalfi Restaurant & Pizzeria",
+    "matchedAddress": "Market St, Nailsworth, Stroud GL6 0BX, UK",
+    "matchedAt": "2026-12-15T09:48:15.611Z"
   }
 }
