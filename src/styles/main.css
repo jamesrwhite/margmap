@@ -21,7 +21,19 @@
 }
 
 :root {
-    --header-height: 76px;
+    --header-height: 68px;
+}
+
+/* The tagline appears at Tailwind's `md` breakpoint, so the header is taller. */
+@media (min-width: 768px) {
+    :root {
+        --header-height: 76px;
+    }
+}
+
+/* Size the header from the variable so the map and panels always meet it. */
+.app-header {
+    height: var(--header-height);
 }
 
 /* Base layout styles */
