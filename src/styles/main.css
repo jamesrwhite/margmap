@@ -102,9 +102,9 @@ html {
     justify-content: center;
 }
 
-.brand-mark span {
-    font-size: 2.5rem;
-    line-height: 1;
+.brand-mark img {
+    width: 2.75rem;
+    height: 2.75rem;
 }
 
 .panel-callout {
