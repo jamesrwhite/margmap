@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <title>Margherita pizza slice</title>
+  <g transform="translate(47 50.5) rotate(20) scale(.92) translate(-50 -48)">
+  <!-- Thin golden base, then tomato sauce -->
+  <path fill="#eba950" d="M12 27Q50 5 88 27L55 92Q50 99 45 92Z"/>
+  <path fill="#e2402b" d="M17 26Q50 8 83 26L53 86Q50 91 47 86Z"/>
+  <!-- Melted mozzarella -->
+  <g fill="#fff3d6">
+    <path d="M23 34C25 28 39 26 44 31C49 36 43 46 36 48C28 50 21 42 23 34Z"/>
+    <path d="M58 55C63 50 70 51 68 58C66 65 61 71 56 69C51 67 53 60 58 55Z"/>
+    <path d="M44 71C48 68 54 71 53 76C52 81 48 82 45 79C42 76 41 73 44 71Z"/>
+  </g>
+  <!-- Basil -->
+  <path fill="#3f8f3a" d="M51 47C49 34 60 27 76 30C76 45 64 53 51 47Z"/>
+  <path fill="#55aa4a" d="M52 49C42 46 35 51 34 62C45 66 54 60 52 49Z"/>
+  <path fill="none" stroke="#2a6b2b" stroke-width="2" stroke-linecap="round" d="M53 45.500Q62 41 69 35M51 51Q45 54 40 58.500"/>
+  <!-- Crust -->
+  <path fill="#c9782f" d="M7 29C2 24 4 16 10 13Q50 -9 90 13C96 16 98 24 93 29C90 32 86 32 83 30Q50 14 17 30C14 32 10 32 7 29Z"/>
+  <path fill="#eba950" d="M9 24C7 20 9 17 13 15Q50 -4 87 15C91 17 93 20 91 24C89 27 86 26 83 24Q50 8 17 24C14 26 11 27 9 24Z"/>
+  <g fill="#c9782f" opacity=".65">
+    <ellipse cx="29" cy="12.500" rx="4.500" ry="2" transform="rotate(-17 29 12.500)"/>
+    <ellipse cx="55" cy="8.500" rx="5" ry="2" transform="rotate(3 55 8.500)"/>
+    <ellipse cx="78" cy="15.500" rx="3.500" ry="1.800" transform="rotate(20 78 15.500)"/>
+  </g>
+  </g>
+</svg>
